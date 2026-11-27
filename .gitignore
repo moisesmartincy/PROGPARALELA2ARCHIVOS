@@ -1,0 +1,39 @@
+# Credenciales y configuraci?n local
+.env
+.env.*
+.envrc
+.netrc
+.npmrc
+.aws/
+.ssh/
+*.pem
+*.key
+*.pfx
+*.p12
+*credentials*.json
+*secrets*.json
+
+# Entornos y archivos generados
+venv/
+.venv/
+__pycache__/
+node_modules/
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.exe
+*.dll
+*.pdb
+*.pyc
+*.zip
+*.rar
+/proyectofinal/fem.cpp/ejecutar_fem
+/proyectofinal/fem.cpp/ejecutar_fdtd
+/proyectofinal/fem.cpp/ejecutar_cfd
+/FINALES/trabjoinvestigacion/paralela/output_serial_demo/
+/FINALES/trabjoinvestigacion/paralela/step_*.png
+
+# Registro de terminal con datos locales
+/moises/avances/comandos.txt
